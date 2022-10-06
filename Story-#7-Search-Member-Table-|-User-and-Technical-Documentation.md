@@ -4,7 +4,8 @@
 1. Make sure you are on the most recent version of the `dev-search-member-table` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
 3. Navigate to the Admin -> Users page
-4. Verify there are fields to search by first name, last name, email, studio status, tool authorization, and expiration date. Also, make sure there is a 5. Test out searching by all of these fields and make sure that the search results make sense with what you searched for.
+4. Verify there are fields to search by first name, last name, email, studio status, tool authorization, and expiration date. Also, make sure there is a search button.
+5. Test out searching by all of these fields and make sure that the search results make sense with what you searched for.
      - Make sure when you click the search button that any values you entered in the fields stay there. For example, if you enter Austin in the first name and click search make sure when the page reloads it still says Austin in there.
      - Test out all of the operators for searching by expiration date. Development2 has an expiration date set at October 7, 2022, if you want to use that for testing. Some other users have expiration dates set but most do not.
 6. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
