@@ -1,5 +1,3 @@
-## Story #7 - Search Member Table
-
 ### End User Documentation 
 
 #### Dev Testing Instructions
