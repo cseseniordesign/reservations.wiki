@@ -3,7 +3,7 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Make sure you are on the most recent version of the dev-search-member-table branch.
+1. Make sure you are on the most recent version of the `dev-search-member-table` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
 3. Navigate to the Admin -> Users page
 4. Verify there are fields to search by first name, last name, email, studio status, tool authorization, and expiration date. Also, make sure there is a 5. Test out searching by all of these fields and make sure that the search results make sense with what you searched for.
@@ -15,16 +15,18 @@
 1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Users page.
 2. Follow steps 3 and up from the dev testing instructions above.
 
+---
+
 ### Technical Documentation 
 
-#### routes/admin/users.rb
-- Added a new constant list EXPIRATION_DATE_SEARCH_OPERATIONS which contains the operations that can be performed when searching by the membership expiration date (<, <=, >, >=, =).
-- Within the get ‘/admin/users/?’ route:
+#### `routes/admin/users.rb`
+- Added a new constant list `EXPIRATION_DATE_SEARCH_OPERATIONS` which contains the operations that can be performed when searching by the membership expiration date (<, <=, >, >=, =).
+- Changes within the `get /admin/users/?` route:
      - Added parameters for the first name, last name, email, tool authorization, expiration date, and expiration date operation.
      - Added logic to filter the search results by the above parameters if they are provided.
      - Passed these new parameters to the view file at the end.
 
-#### views/admin/users.erb
+#### `views/admin/users.erb`
 - Changed the two columns that contain the search options to break at medium screen sizes instead of small.
 - Added input fields for first name, last name, and email.
 - Added a dropdown to select the expiration date search operation and a date picker input field to select the expiration date.
