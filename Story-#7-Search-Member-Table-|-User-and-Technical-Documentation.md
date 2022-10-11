@@ -7,6 +7,7 @@
 4. Verify there are fields to search by first name, last name, email, studio status, tool authorization, and expiration date. Also, make sure there is a search button.
 5. Test out searching by all of these fields and make sure that the search results make sense with what you searched for.
      - Make sure when you click the search button that any values you entered in the fields stay there. For example, if you enter Austin in the first name and click search make sure when the page reloads it still says Austin in there.
+     - The first name, last name, and email fields should search by contains and not equals.
      - Test out all of the operators for searching by expiration date. Development2 has an expiration date set at October 7, 2022, if you want to use that for testing. Some other users have expiration dates set but most do not.
 6. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
 
@@ -22,7 +23,7 @@
 - Added a new constant list `EXPIRATION_DATE_SEARCH_OPERATIONS` which contains the operations that can be performed when searching by the membership expiration date (<, <=, >, >=, =).
 - Changes within the `get /admin/users/?` route:
      - Added parameters for the first name, last name, email, tool authorization, expiration date, and expiration date operation.
-     - Added logic to filter the search results by the above parameters if they are provided.
+     - Added logic to filter the search results by the above parameters if they are provided. First name, last name, and email are searched by contains not equals.
      - Passed these new parameters to the view file at the end.
 
 #### `views/admin/users.erb`
