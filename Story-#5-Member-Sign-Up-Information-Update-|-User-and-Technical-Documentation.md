@@ -19,7 +19,6 @@
 ### Technical Documentation 
 
 #### `routes/new_members.rb`
-- Remove unneeded `event_id` post parameter
 - Create a user with the parameters from the signup post request
 - Added a new constant variable `username_parameters` based on these parameters:
      - First letter of first name
