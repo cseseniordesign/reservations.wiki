@@ -18,16 +18,22 @@
 
 ### Technical Documentation 
 
-#### `routes/admin/users.rb`
-- Added a new constant list `EXPIRATION_DATE_SEARCH_OPERATIONS` which contains the operations that can be performed when searching by the membership expiration date (<, <=, >, >=, =).
-- Changes within the `get /admin/users/?` route:
-     - Added parameters for the first name, last name, email, tool authorization, expiration date, and expiration date operation.
-     - Added logic to filter the search results by the above parameters if they are provided. First name, last name, and email are searched by contains not equals.
-     - Passed these new parameters to the view file at the end.
+#### `routes/new_members.rb`
+- Remove unneeded `event_id` post parameter
+- Create a user with the parameters from the signup post request
+- Added a new constant variable `username_parameters` based on these parameters:
+     - First letter of first name
+     - First 5 letters of last name
+     - If it is a duplicate username, append a number on the end starting at 2 rather than 1.
+- Created a loop for appending a number on the end of automatically generated usernames in the case of duplicate usernames:
+     - If the username is not in the database, do not append a number
+     - If the username is in the database, append a number starting at 2
+     - Add the username to the user object
+- Save the user object to the database
 
-#### `views/admin/users.erb`
-- Changed the two columns that contain the search options to break at medium screen sizes instead of small.
-- Added input fields for first name, last name, and email.
-- Added a dropdown to select the expiration date search operation and a date picker input field to select the expiration date.
-- Added a search button to initiate the search.
-- Removed unnecessary javascript logic.
+#### `views/new_member_signup.erb`
+- Updated the form to be a field set
+- Updated the form to have a separate input for first and last name
+- Updated the form to have an email address input box
+- Updated the form to have a drop down for University Status
+- Changed the style class on a few buttons to fit 100% of the width
