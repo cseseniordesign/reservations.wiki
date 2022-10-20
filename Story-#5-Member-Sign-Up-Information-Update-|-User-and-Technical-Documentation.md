@@ -6,7 +6,7 @@
 3. Navigate to `/new_members/`
 4. Choose a new member orientation to sign up for
 5. Fill out the form and verify that the fields of first name, last name, email, and university status exist.
-6. After submitting the form, verify that the user you created is in the database along with an auto populated username based on the first initial of their first name, and first 5 letters of their last name. 
+6. After submitting the form, verify that the user you created is in the database along with an auto populated username based on the first initial of their first name, first 5 letters of their last name, and a number starting at 2 and counting up for each additional duplicate username. 
 7. Attempt to create another user with the same name and verify that their auto generated username has a number appended onto the end, starting at 2 and increasing chronologically.
 8. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
 
