@@ -9,7 +9,8 @@
      - Make sure when you click the search button that any values you entered in the fields stay there. For example, if you enter Austin in the first name and click search make sure when the page reloads it still says Austin in there.
      - The first name, last name, and email fields should search by contains and not equals.
      - Test out all of the operators for searching by expiration date. Development2 has an expiration date set at October 7, 2022, if you want to use that for testing. Some other users have expiration dates set but most do not.
-6. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
+6. Ensure that username is now a column in the table and that it is populated with usernames of the users.
+7. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Users page.
@@ -32,5 +33,6 @@
 - Added a dropdown to select the expiration date search operation and a date picker input field to select the expiration date.
 - Added a search button to initiate the search.
 - Removed unnecessary javascript logic.
+- Added a username column to the table.
 
 
