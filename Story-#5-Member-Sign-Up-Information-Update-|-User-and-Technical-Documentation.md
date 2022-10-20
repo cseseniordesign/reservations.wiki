@@ -23,7 +23,8 @@
 - Added a new constant variable `username_parameters` based on these parameters:
      - First letter of first name
      - First 5 letters of last name
-     - If it is a duplicate username, append a number on the end starting at 2 rather than 1.
+     - A number, starting at 2
+     - If it is a duplicate username, increment the number until the username is unique
 - Created a loop for appending a number on the end of automatically generated usernames in the case of duplicate usernames:
      - If the username is not in the database, do not append a number
      - If the username is in the database, append a number starting at 2
