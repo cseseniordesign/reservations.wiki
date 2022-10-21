@@ -28,8 +28,8 @@
      - Added logic to pass the current `page`, `max_page`, `pagination_start`, `pagination_end`, and `users_per_page` to the view.
 
 #### `views/admin/users.erb`
-     - Added a dropdown to choose between 1, 5, and 10 users shown per page.
-     - Added pagination to the bottom of the page if the search has more than 1 page.
-     - Added javascript logic to handle changing pages and changing the users per page.
+- Added a dropdown to choose between 1, 5, and 10 users shown per page.
+- Added pagination to the bottom of the page if the search has more than 1 page.
+- Added javascript logic to handle changing pages and changing the users per page.
 
 
