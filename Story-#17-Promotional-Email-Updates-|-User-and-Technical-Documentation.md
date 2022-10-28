@@ -9,14 +9,22 @@
     - You should change the expiration date either via database or the edit users page to test that `space_status` is set appropriately for both current and expired users.
 5. Navigate to the Admin -> Email page and click "compose"
 6. Verify there are labels and checkboxes for sending emails to all active users, all inactive users, and all users with specific tool authorizations. There should also be a multiple select field for the tool authorizations.
-    - Currently for testing purposes line 30 in `emails.rb` is hardcoded to only send emails to users with adobrusky2@huskers.unl.edu email. Change this to be your email for testing purposes. 
+    - Currently line 30 in `emails.rb` is hardcoded to only send emails to users with adobrusky2@huskers.unl.edu email. Change this to be your email for testing purposes. This line will be removed before these changes are merged to stable and rolled to production.
     - Ensure that sending emails by these methods works as expected. Change the expiration date, UNL relation, and tool authorizations of whichever account is connected to the hardcoded email (in my case it was development2 since I was using adobrusky2@huskers.unl.edu) if necessary to ensure that all of these functionalities work.
     - Ensure that checking the option to include the opt-out message works by appending that message to the email. Ensure the link works and make sure if the box isn't checked that the message is not appended to the email. If the user is already logged in when the link is clicked it should take them straight to the `me` page to adjust their email preferences. If they are not logged in then it should take them to the `login` page and redirect them to the `me` page after they log in.
 7. Ensure there are no errors in the console throughout your testing, the page is still responsive on all screen sizes, and everything is readable in dark and light mode.
 
 #### Production Testing Instructions
-1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Users page.
-2. Follow steps 3 and up from the dev testing instructions above.
+1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Email page.
+2. Navigate to the "My Account" page
+3. Verify that there is a label and checkbox to opt-out of future emails. Verify that changing this checkbox and updating the profile updates the user's `space_status` appropriately in the database. The `space_status` should be either current, expired, current_no_email, or expired_no_email based on their expiration date and opt-out status. 
+    - You can view the `space_status` of development2 by searching for development2 on the Admin -> Users page and then clicking the "edit" button. Form there it will show you the `space_status` of the user.
+    - You should change the expiration date either via the edit users page to test that `space_status` is set appropriately for both current and expired users.
+4. Navigate to the Admin -> Email page and click "compose"
+5. Verify there are labels and checkboxes for sending emails to all active users, all inactive users, and all users with specific tool authorizations. There should also be a multiple select field for the tool authorizations.
+    - Ensure that sending emails by these methods works as expected.
+    - Ensure that checking the option to include the opt-out message works by appending that message to the email. Ensure the link works and make sure if the box isn't checked that the message is not appended to the email. If the user is already logged in when the link is clicked it should take them straight to the `me` page to adjust their email preferences. If they are not logged in then it should take them to the `login` page and redirect them to the `me` page after they log in.
+6. Ensure there are no errors in the console throughout your testing, the page is still responsive on all screen sizes, and everything is readable in dark and light modes.
 
 ---
 
