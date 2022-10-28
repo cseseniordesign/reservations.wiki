@@ -11,6 +11,7 @@
 6. Verify there are labels and checkboxes for sending emails to all active users, all inactive users, and all users with specific tool authorizations. There should also be a multiple select field for the tool authorizations.
     - Currently for testing purposes line 30 in `emails.rb` is hardcoded to only send emails to users with adobrusky2@huskers.unl.edu email. Change this to be your email for testing purposes. 
     - Ensure that sending emails by these methods works as expected. Change the expiration date, UNL relation, and tool authorizations of whichever account is connected to the hardcoded email (in my case it was development2 since I was using adobrusky2@huskers.unl.edu) if necessary to ensure that all of these functionalities work.
+    - Ensure that checking the option to include the opt-out message works by appending that message to the email. Ensure the link works and make sure if the box isn't checked that the message is not appended to the email.
 7. Ensure there are no errors in the console throughout your testing, the page is still responsive on all screen sizes, and everything is readable in dark and light mode.
 
 #### Production Testing Instructions
