@@ -3,9 +3,9 @@
 #### Dev Testing Instructions
 1. Make sure you are on the most recent version of the `Development` branch.
 2. Start your dev environment and navigate to the page http://localhost:9393/new_members/.
-     - Ensure you are on localhost specifically as the google reCaptcha requires specific domains to be registered.
+     - Ensure you are on localhost specifically as google reCaptcha requires specific domains to be registered.
 3. Select one of the sign up events to move forward to the sign up page.
-4. Ensure that the google reCaptcha is rendered at the bottom of the form.
+4. Ensure that the reCaptcha is rendered at the bottom of the form.
 5. Test the reCaptcha by both completing the verification and not completing the verification.
      - Ensure you still enter information for the member every time you test the reCaptcha.
      - reCaptcha data is stored in cache so not every attempt will require you to complete the puzzle associated.
