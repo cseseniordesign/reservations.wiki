@@ -7,7 +7,8 @@
 4. Change the `scheduler.cron` function syntax to be a minute or two from when you will start the program. Cron syntax is in 24 hour time. The first variable is the minute, and the second is the hour. For example: to set it to send every day at 4:30 pm, you would write the syntax: `scheduler.cron '30 16 * * * America/Chicago' do`.
 5. Save your changes.
 6. Start your dev environment and navigate to any site page to start the schedule process. Note: if the site is loaded more than once, the console will display an error notifying you that only one instance of `scheduler.rb` can be running at one time. This is intentional.
-7. Wait until it is the time you entered, and shortly after you should receive an email expiration reminder.
+7. Wait until it is the time you entered, and within 10 seconds you should receive an email expiration reminder.
+8. End the program and be sure to change the `scheduler.cron` function syntax back to the original time.
 
 ---
 
