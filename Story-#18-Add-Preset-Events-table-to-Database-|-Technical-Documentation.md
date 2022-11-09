@@ -11,4 +11,3 @@
        - `max_signups` INT(11) NULL,
        - `duration` INT(11) NULL,
      - Added join table between `preset_events` and `resources` called `preset_events_has_resources` to have access between the tables
-- 
