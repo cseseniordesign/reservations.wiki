@@ -7,7 +7,6 @@
 - Story #40 Edit Multiple Expirations
 - Story #6 Automated Membership Expiration Reminder
 - Story #27 User Interface for Modifying when Automated Membership Expiration Reminders are Sent 
-    - This is an admin-only feature so it could potentially be included in the release, but since it depends on story #6 it will not be included.
 
 #### Current Features Omitted from Release #1 Until End of Project
 - Story #1 Active Membership Heading
