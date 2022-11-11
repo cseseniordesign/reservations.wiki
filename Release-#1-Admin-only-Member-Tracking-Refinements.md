@@ -2,7 +2,6 @@
 - Story #16 Search Member Table
 - Story #4 Sort Member Table
 - Story #23 Email Validation
-    - This does include some minor user interface changes that current members would see, so it may need to be released at the end of the project instead; however, since it is mainly backend I could see it making sense to include it in the release.
 - Story #17 Promotional Email Updates
 - Story #40 Edit Multiple Expirations
 - Story #6 Automated Membership Expiration Reminder
