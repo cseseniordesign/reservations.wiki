@@ -4,7 +4,7 @@
 - Story #4 Sort Member Table
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%234-Sort-Member-Table-%7C-User-and-Technical-Documentation)
 - Story #23 Email Validation
-    - User and technical documentation
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2323-Add-Email-Validation)
 - Story #17 Promotional Email Updates
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2317-Promotional-Email-Updates-%7C-User-and-Technical-Documentation)
 - Story #40 Edit Multiple Expirations
