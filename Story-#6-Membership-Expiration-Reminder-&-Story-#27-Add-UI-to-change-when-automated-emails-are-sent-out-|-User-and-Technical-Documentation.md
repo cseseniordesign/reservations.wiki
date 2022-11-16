@@ -31,3 +31,9 @@
 
 #### `models/user.rb`
 - Previously the email template had a space between the user's name and the following period. Added `.chop` to the email template body to remove the space.
+
+#### `models/expiration_reminder.rb`
+- Added ExpirationReminder model which inherent ActiveRecord to connect this model to the "expiration_reminders" table in the database. This model has two methods to get the first and second reminder values from the database. 
+
+#### `scripts/email_expiring_users.rb`
+-Updating this file to retrieve the first and the second reminder values from the expiration reminder model instead of the hardcoded values previously.  
