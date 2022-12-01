@@ -11,7 +11,7 @@
 - Story #32 Add a UI to Auto-fill Events based on Preset
     - Not on the staging environment yet, development is still in progress.
 - Story #67 Hide UNL Login
-    - Not on the staging environment yet, development is still in progress.
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2367-Hide-UNL-Login-%7C-User-and-Technical-Documentation)
 - Story #64 Reduce Member Table Load Time
     - Not on the staging environment yet, development is still in progress.
 
