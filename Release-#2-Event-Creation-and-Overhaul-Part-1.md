@@ -1,9 +1,14 @@
 #### Features to be Included in Release #2
 - Story #30, #52, #55, #73 Add Trainers to Events
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2352-Add-%22make-trainer%22-checkbox-on-user-edit-page,-Story-%2330-Add-trainers-to-events)
 - Story #31, #49 Add Preset Events
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2331,-%2349-Add-UI-For-Managing-Event-Presets-%7C-User-and-Technical-Documentation)
 - Story #32 Add a UI to Auto-fill Events based on Preset
+    - Not on the staging environment yet, development is still in progress.
 - Story #67 Hide UNL Login
+    - Not on the staging environment yet, development is still in progress.
 - Story #64 Reduce Member Table Load Time
+    - Not on the staging environment yet, development is still in progress.
 
 #### Current Features Omitted from Release #1 and #2
 - Story #1 Active Membership Heading
@@ -13,3 +18,4 @@
 - Story #2 Member Sign-Up Captcha
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%232-Member-Sign-Up-Captcha-%7C-User-and-Technical-Documentation)
 - Story #19, #43 Add attending checkbox
+    - Development is still in progress.
