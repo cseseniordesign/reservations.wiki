@@ -14,7 +14,7 @@
 10. Edit the event.
 11. Optional: change some details, such as adding text to the Description.
 12. Click Save Event.
-13. You should receive an email notifying you of the event being modified. Note: the Home Page link in the email will link to the live site, not localhost.
+13. You should receive an email notifying you of the event being modified. Verify that the "home page" link takes you to your home page.
 14. Navigate to your home page. Verify that the event is listed under My Trainings.
 15. Go back to the Events page and edit the event again.
 16. Remove the Trainer from the event.
@@ -30,7 +30,7 @@
 
 #### `models/user.rb`
 - Defined a method to email the trainer when they are added to an event.
-- Defined a method to email the trainer when an event they are assigned to is modified.
+- Defined a method to email the trainer when an event they are assigned to is modified. Added a dynamic "home page" link.
 - Defined a method to email the trainer when they are removed from an event.
 - Defined a method to email the trainer when an event they are assigned to is deleted.
 
