@@ -12,7 +12,8 @@
     - Not on the staging environment yet, development is still in progress.
 - Story #67 Hide UNL Login
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2367-Hide-UNL-Login-%7C-User-and-Technical-Documentation)
-- Story #64 Reduce Member Table Load Time
+- Story #64 Reduce Member Table Load Time, Story #68 Remove expiration status from studio status in edit user | User and Technical Documentation
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2364-Reduce-Member-Table-Load-Time,-Story-%2368-Remove-expiration-status-from-studio-status-in-edit-user-%7C-User-and-Technical-Documentation)
     - Not on the staging environment yet, development is still in progress.
 
 #### Current Features Omitted from Release #1 and #2
@@ -23,4 +24,5 @@
 - Story #2 Member Sign-Up Captcha
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%232-Member-Sign-Up-Captcha-%7C-User-and-Technical-Documentation)
 - Story #19, #43 Add attending checkbox
+    - This was originally going to be included in the release, but due to some complications, it won't be able to have full functionality until after the tool overhaul.
     - Development is still in progress.
