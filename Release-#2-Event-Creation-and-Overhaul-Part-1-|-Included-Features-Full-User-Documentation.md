@@ -110,6 +110,7 @@ end
 2. Follow step 3 and 4 from the dev testing instructions.
 
 ## Story #64 Reduce Member Table Load Time, Story #68 Remove expiration status from studio status in edit user
+- Not yet on the staging environment
 #### Dev Testing Instructions
 1. Make sure you are on the most recent version of the `dev-reduce-member-table-loading-time` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
