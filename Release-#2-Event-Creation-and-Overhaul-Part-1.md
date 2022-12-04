@@ -12,7 +12,7 @@
     - Not on the staging environment yet, development is still in progress.
 - Story #67 Hide UNL Login
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2367-Hide-UNL-Login-%7C-User-and-Technical-Documentation)
-- Story #64 Reduce Member Table Load Time, Story #68 Remove expiration status from studio status in edit user | User and Technical Documentation
+- Story #64 Reduce Member Table Load Time, Story #68 Remove expiration status from studio status in edit user
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2364-Reduce-Member-Table-Load-Time,-Story-%2368-Remove-expiration-status-from-studio-status-in-edit-user-%7C-User-and-Technical-Documentation)
     - Not on the staging environment yet, development is still in progress.
 
