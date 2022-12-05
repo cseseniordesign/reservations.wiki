@@ -19,12 +19,12 @@
 
 ### Technical Documentation 
 
-#### `routes/admin/users.rb`
+#### `routes/admin/events.rb`
 - Changes within the `get /admin/users/?` route:
      - Added logic to determine which way to sort based on passed fields from the view
      - Added logic to pass the current 'sort_by_name', 'sort_by_email', and 'sort_by_expiration' to the view.
 
-#### `views/admin/users.erb`
+#### `views/admin/signup_list.erb`
 - Added one button for each type of sort (three buttons)
 - Added hidden fields to keep track of each sort
 - Added javascript logic to handle reloading the page to change the sort of the users
