@@ -1,16 +1,15 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Make sure you are on the most recent version of the `dev-search-member-pagination` branch.
+1. Make sure you are on the most recent version of the `dev-update-attending-checkbox-to-update-DB` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
-3. Navigate to the Admin -> Users page
-4. Ensure there are three buttons above the user table. Ensure when you click any of the buttons that the page reloads with the users resorted based on the clicked button.
-5. Click the Name Sort button.
-    - The current page should be reloaded to be sorted based on name. Ensure if clicked again it will reverse the order based on name.
-6. Click the Email Sort button.
-    - The current page should be reloaded to be sorted based on email. Ensure if clicked again it will reverse the order based on email.
-7. Click the Expiration Date Sort button.
-    - The current page should be reloaded to be sorted based on the expiration date. Ensure if clicked again it will reverse the order based on expiration date.
+3. Navigate to the Admin -> Event page
+4. Create a new Event and reserve tools for the event 
+5. Login with multiple accounts and signup for the event that you created (event_signups table in the DB has these records and attended value =0)
+6. Login with development2 and navigate to Admin -> Event page again
+7. Select the signup list under the Signups column  
+8. Check the attended members and click save signup list (DB: event_signups table - attended column value = 1, resource_authorizations table added new records )
+9. repeat step 7 and uncheck the checked boxes to reverse the behavior in step 8  
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Users page.
