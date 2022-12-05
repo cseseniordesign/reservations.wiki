@@ -20,13 +20,12 @@
 ### Technical Documentation 
 
 #### `routes/admin/events.rb`
-- Changes within the `get /admin/users/?` route:
-     - Added logic to determine which way to sort based on passed fields from the view
-     - Added logic to pass the current 'sort_by_name', 'sort_by_email', and 'sort_by_expiration' to the view.
-
+- Changes within the `post /admin/events/:event_id/signup_list/?` route:
+     - Added logic to add the tool permission same as the reserved tools for the event to the checked-off member and set the attended value to one. 
+     - Added logic to remove the given tool permission from this event when unchecking a checked member and resetting the attended value to zero. 
 #### `views/admin/signup_list.erb`
-- Added one button for each type of sort (three buttons)
-- Added hidden fields to keep track of each sort
-- Added javascript logic to handle reloading the page to change the sort of the users
+- Added an explanatory header above the table 
+- Added a form with submit button
+- Added logic to check the checkbox of the saved attended member
 
 
