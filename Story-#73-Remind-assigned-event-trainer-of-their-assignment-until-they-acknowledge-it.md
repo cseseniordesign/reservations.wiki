@@ -6,7 +6,8 @@
 3. Start editing the user details for yourself.
 3. Scroll down and check the Make Trainer checkbox. This will allow you to be assigned as a Trainer to events. It also adds the My Trainings section to your Home Page.
 4. Click the Update button to finish editing the user.
-5. Go to the Events page and create a New Event.
+5. Go to the Events page. Check all the events and make sure no trainers are assigned to any events. This will ensure other users do not get notifications during your testing.
+5. Create a new event.
 6. Fill out the required sections.
 7. Under the Trainer drop-down, select yourself.
 8. Create the event.
