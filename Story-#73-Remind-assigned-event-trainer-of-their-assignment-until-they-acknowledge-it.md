@@ -7,12 +7,12 @@
 3. Scroll down and check the Make Trainer checkbox. This will allow you to be assigned as a Trainer to events. It also adds the My Trainings section to your Home Page.
 4. Click the Update button to finish editing the user.
 5. Go to the Events page. Check all the events and make sure no trainers are assigned to any events. This will ensure other users do not get notifications during your testing.
-5. Create a new event.
-6. Fill out the required sections.
-7. Under the Trainer drop-down, select yourself.
-8. Create the event.
-9. Navigate to `config/initializers/scheduler.rb`
-10. Copy and paste the following function _after_ the `scheduler.cron` function:
+6. Create a new event.
+7. Fill out the required sections.
+8. Under the Trainer drop-down, select yourself.
+9. Create the event.
+10. Navigate to `config/initializers/scheduler.rb`
+11. Copy and paste the following function _after_ the `scheduler.cron` function:
 
 ```
 scheduler.every '20s' do
@@ -20,20 +20,20 @@ scheduler.every '20s' do
 end
 ```
 
-12. Save the file.
-12. Start the server on `localhost` and navigate to any page. This will start the scheduler.
-13. After about 20 seconds, you should receive an email with the subject "Nebraska Innovation Studio - Unconfirmed Training."
-14. Navigate to your home page (you can use the link in the email).
-15. Scroll down to find your event and click "Confirm Training."
-16. You should not receive any further emails, unless you are a trainer for other events and have not confirmed them yet.
-17. Navigate to the Events page.
-18. Edit the event and remove yourself as a trainer.
-19. Save the event.
-20. Edit the event once again and assign yourself as a trainer.
-21. Navigate to your home page.
-22. Verify that the event is _**not confirmed**_.
-23. Stop the program.
-24. Remove the code you added in step 11 and save the file.
+13. Save the file.
+14. Start the server on `localhost` and navigate to any page. This will start the scheduler.
+15. After about 20 seconds, you should receive an email with the subject "Nebraska Innovation Studio - Unconfirmed Training."
+16. Navigate to your home page (you can use the link in the email).
+17. Scroll down to find your event and click "Confirm Training."
+18. You should not receive any further emails, unless you are a trainer for other events and have not confirmed them yet.
+19. Navigate to the Events page.
+20. Edit the event and remove yourself as a trainer.
+21. Save the event.
+22. Edit the event once again and assign yourself as a trainer.
+23. Navigate to your home page.
+24. Verify that the event is _**not confirmed**_.
+25. Stop the program.
+26. Remove the code you added in step 11 and save the file.
 
 ---
 
