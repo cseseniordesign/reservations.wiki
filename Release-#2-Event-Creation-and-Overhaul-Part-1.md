@@ -9,7 +9,7 @@
 - Story #31, #49 Add Preset Events
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2331,-%2349-Add-UI-For-Managing-Event-Presets-%7C-User-and-Technical-Documentation)
 - Story #32 Add a UI to Auto-fill Events based on Preset
-    - [User and technical documentation]()
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2332-Add-a-UI-to-auto-fill-the-current-event-creation-form-based-on-a-selected-preset-event)
 - Story #67 Hide UNL Login
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2367-Hide-UNL-Login-%7C-User-and-Technical-Documentation)
 - Story #64 Reduce Member Table Load Time, Story #68 Remove expiration status from studio status in edit user
