@@ -1,6 +1,6 @@
 #### Features to be Included in Release #2
 - Story #30, #52, #55, #73 Add Trainers to Events
-    - Story #30, #50 Adding Trainers to events and adding the "make trainer" checkbox on the user edit page
+    - Story #30, #52 Adding Trainers to events and adding the "make trainer" checkbox on the user edit page
         - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2352-Add-%22make-trainer%22-checkbox-on-user-edit-page,-Story-%2330-Add-trainers-to-events)
     - Story #55 Notify the assigned trainer when assigned to event or when event details are modified
         - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2355-Notify-assigned-trainer-when-assigned-to-event-or-when-event-details-are-modified)
