@@ -1,7 +1,7 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Make sure you are on the most recent version of the `dev-event-presets` branch.
+1. Make sure you are on the most recent version of the `dev-fix-negative-duration` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
 3. Navigate to the Admin -> Events page
 4. Click the button in the toolbox to navigate to the event page.
