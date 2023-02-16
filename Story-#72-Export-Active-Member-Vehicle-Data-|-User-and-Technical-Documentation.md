@@ -23,7 +23,7 @@
 - Added a check to make sure it only pulls vehicles from current active members
 - Exports the data to a CSV
 
-#### 'views/admin/users.erb`
+#### `views/admin/users.erb`
 - Added a button to click for an admin to export the vehicle data
 
 
