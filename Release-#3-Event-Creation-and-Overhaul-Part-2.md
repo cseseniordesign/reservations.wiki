@@ -5,7 +5,7 @@
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2390,-%2391-Email-Bug-Fixes-%7C-User-and-Technical-Documentation)
 - Story #92 Preserve an event's duration when editing an event
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2392-Keep-an-event's-end-time-when-editing-the-event)
-- Story #87 Convert calendar events to an exportable format
+- Story #87 Convert calendar events to an exportable format for download
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2387-Convert-calendar-events-to-exportable-format)
 - Story #71 Add UI for Entering Vehicle Information
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2371-Add-UI-for-entering-vehicle-information)
