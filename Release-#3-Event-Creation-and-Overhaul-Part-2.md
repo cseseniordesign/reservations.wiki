@@ -18,7 +18,7 @@
 - Story #54 Export events to outlook and google calendar on signup
     - Development in progress.
 
-#### Completed Features Omitted from Release #1 and #2
+#### Completed Features Omitted from Release #1, #2, and #3
 - Story #1 Active Membership Heading
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%231-Active-Membership-Heading-%7C-User-and-Technical-Documentation)
 - Story #5 Member Sign-Up Information Updates
