@@ -1,5 +1,5 @@
 #### Features to be Included in Release #3
-- Story #89 Negative Duration Event Big
+- Story #89 Negative Duration Event Bug
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2389-Fix-Negative-Duration-Bug-%7C-User-and-Technical-Documentation)
 - Story #90, #91 Email Bug Fixes (Multiple automated emails being sent and studio-wide emails not sending)
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2390,-%2391-Email-Bug-Fixes-%7C-User-and-Technical-Documentation)
