@@ -15,8 +15,6 @@
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2356,-Add-alert-center-to-sign-up-for-notifications)
 - Story #65 Tabs for sorting by workshop area
     - Development in progress.
-- Story #54 Export events to outlook and google calendar on signup
-    - Development in progress.
 
 #### Completed Features Omitted from Release #1, #2, and #3
 - Story #1 Active Membership Heading
