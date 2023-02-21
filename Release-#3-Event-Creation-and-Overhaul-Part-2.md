@@ -11,9 +11,9 @@
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2371-Add-UI-for-entering-vehicle-information)
 - Story #72 Export Vehicle Information
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2372-Export-Active-Member-Vehicle-Data-%7C-User-and-Technical-Documentation)
-- Story #65 Tabs for sorting by workshop area
-    - Development in progress.
 - Story #56 Add alert center to sign up for notifications
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2356,-Add-alert-center-to-sign-up-for-notifications)
+- Story #65 Tabs for sorting by workshop area
     - Development in progress.
 - Story #54 Export events to outlook and google calendar on signup
     - Development in progress.
