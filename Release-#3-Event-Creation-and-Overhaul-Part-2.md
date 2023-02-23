@@ -13,8 +13,6 @@
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2372-Export-Active-Member-Vehicle-Data-%7C-User-and-Technical-Documentation)
 - Story #56 Add alert center to sign up for notifications
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2356,-Add-alert-center-to-sign-up-for-notifications)
-- Story #65 Tabs for sorting by workshop area
-    - Development in progress.
 
 #### Completed Features Omitted from Release #1, #2, and #3
 - Story #1 Active Membership Heading
