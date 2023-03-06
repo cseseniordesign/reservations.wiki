@@ -11,11 +11,11 @@
 8. Edit the created event from Upcoming Event Items by clicking the title of the event, then modify the authorization tool list and save the updated event. 
 9. To ensure that your updates have been saved, please click on the title of the event once more. 
 10. To remove the event that you have created, navigate to the action column and select the delete button. 
-11. Make sure that all records associated with the event have been properly removed from the event_authorizations table in the database.
+11. Make sure that all records associated with the event have been properly removed from the `event_authorizations` table in the database.
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
-2. Log in as an admin user, then Follow steps 3 and up from the dev testing instructions above.
+2. Log in as an admin user, then Follow steps 3-10 from the dev testing instructions above.
 ---
 
 ### Technical Documentation 
