@@ -1,30 +1,20 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Make sure you are on the most recent version of the `dev-promo-emails` branch.
-2. Start your dev environment and log in with development2 so you have all permissions.
-3. Navigate to the "My Account" page
-4. Verify that there is a label and checkbox to opt-out of future emails. Verify that changing this checkbox and updating the profile updates the user's `space_status` appropriately in the database. The `space_status` should be either current, expired, current_no_email, or expired_no_email based on their expiration date and opt-out status. 
-    - You can view the `space_status` of development2 with this query: select space_status from users where id=3488;
-    - You should change the expiration date either via database or the edit users page to test that `space_status` is set appropriately for both current and expired users.
-5. Navigate to the Admin -> Email page and click "compose"
-6. Verify there are labels and checkboxes for sending emails to all active users, all inactive users, and all users with specific tool authorizations. There should also be a multiple select field for the tool authorizations.
-    - Currently line 30 in `emails.rb` is hardcoded to only send emails to users with adobrusky2@huskers.unl.edu email. Change this to be your email for testing purposes. This line will be removed before these changes are merged to stable and rolled to production.
-    - Ensure that sending emails by these methods works as expected. Change the expiration date, UNL relation, and tool authorizations of whichever account is connected to the hardcoded email (in my case it was development2 since I was using adobrusky2@huskers.unl.edu) if necessary to ensure that all of these functionalities work.
-    - Ensure that checking the option to include the opt-out message works by appending that message to the email. Ensure the link works and make sure if the box isn't checked that the message is not appended to the email. If the user is already logged in when the link is clicked it should take them straight to the `me` page to adjust their email preferences. If they are not logged in then it should take them to the `login` page and redirect them to the `me` page after they log in.
-7. Ensure there are no errors in the console throughout your testing, the page is still responsive on all screen sizes, and everything is readable in dark and light mode.
+1. Ensure you are on the most recent version of the `dev-add-event-authorizations` branch.
+2. Start your dev environment and log in with development2, so you have all permissions.
+3. Navigate to the Events tab under Admin.
+4. From the toolbox, click the Event Presets button, then create a new preset by clicking the "+ new preset" button.  
+5. Select preset tool authorization and save the new preset. 
+6. Navigate to the Events page and create a new event from the newly created preset. 
+7. Make sure that all authorization tools from the preset are preselected on the new event page, and make sure to check the checkbox next to tool authorization to save the selected list. 
+8. Edit the created event from Upcoming Event Items by clicking the title of the event, then modify the authorization tool list and save the updated event. 
+9. To ensure that your updates have been saved, please click on the title of the event once more. 
+10. To remove the event that you have created, navigate to the action column and select the delete button. 
+11. Make sure that all records associated with the event have been properly removed from the event_authorizations table in the database.
 
 #### Production Testing Instructions
-1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Email page.
-2. Navigate to the "My Account" page
-3. Verify that there is a label and checkbox to opt-out of future emails. Verify that changing this checkbox and updating the profile updates the user's `space_status` appropriately in the database. The `space_status` should be either current, expired, current_no_email, or expired_no_email based on their expiration date and opt-out status. 
-    - You can view the `space_status` of development2 by searching for development2 on the Admin -> Users page and then clicking the "edit" button. Form there it will show you the `space_status` of the user.
-    - You should change the expiration date either via the edit users page to test that `space_status` is set appropriately for both current and expired users.
-4. Navigate to the Admin -> Email page and click "compose"
-5. Verify there are labels and checkboxes for sending emails to all active users, all inactive users, and all users with specific tool authorizations. There should also be a multiple select field for the tool authorizations.
-    - Ensure that sending emails by these methods works as expected.
-    - Ensure that checking the option to include the opt-out message works by appending that message to the email. Ensure the link works and make sure if the box isn't checked that the message is not appended to the email. If the user is already logged in when the link is clicked it should take them straight to the `me` page to adjust their email preferences. If they are not logged in then it should take them to the `login` page and redirect them to the `me` page after they log in.
-6. Ensure there are no errors in the console throughout your testing, the page is still responsive on all screen sizes, and everything is readable in dark and light modes.
+1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account with elevated permissions to view the Admin -> Email page.
 
 ---
 
