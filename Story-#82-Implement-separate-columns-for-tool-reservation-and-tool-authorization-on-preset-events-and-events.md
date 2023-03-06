@@ -14,8 +14,8 @@
 11. Make sure that all records associated with the event have been properly removed from the event_authorizations table in the database.
 
 #### Production Testing Instructions
-1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account with elevated permissions to view the Admin -> Email page.
-
+1. Go to https://innovationstudio-manager.unl.edu/home/
+2. Follow steps 3 and up from the dev testing instructions above.
 ---
 
 ### Technical Documentation 
