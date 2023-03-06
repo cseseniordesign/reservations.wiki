@@ -40,7 +40,7 @@
 - Implemented the logic to pre-select the list of authorization tools.
 
 #### `views/admin/new_preset_event.erb`
-- change the list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
 
 
 
