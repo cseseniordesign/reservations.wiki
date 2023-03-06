@@ -20,16 +20,16 @@
 
 ### Technical Documentation 
 
-#### `app.rb`
-- Added an optional parameter to `require_login` named redirect_after_login. If this parameter is passed to the method then a `next_page` parameter will be added to the login route. This is used for redirecting to the `me` page when a user clicks the link in an email to opt-out.
+#### `models/event.rb`
+- adding relationship of type "has_many" to event_authorizations. 
+- adding has_authorization method. 
 
-#### `models/user.rb`
-- Added a new method `get_expiration_date`.
+#### `models/event_authorization.rb`
+- created a new class named EventAuthorization connected to events and resources tables.
 
-#### `routes/auth.rb`
-- Added a new GET action, `/opt_out/?`. This action will require a login and if the user is not logged in then it will redirect them to the `me` page after they log in. If the user is already logged in they are redirected to the `me` page.
-- Changes within the POST `/me/?` action:
-    - Added logic to check if the user's expiration date is current or expired so that the user's `space_status` can be set accurately. If the user checked the box to opt-out of future emails on the `me` page then "_no_email" is appended to their `space_status`.
+#### `routes/admin/events.rb`
+- Changes within the GET `/admin/events/create/?` action:
+    - grabbing all tools from the database and passing them to `admin/new_event.erb`
 
 #### `routes/admin/emails.rb`
 - Changes within the GET `/admin/email/send/?` action:
@@ -45,8 +45,8 @@
 #### `views/login.erb`
 - Added a hidden field to store the value of `next_page` so that it can be posted to the controller along with the login form fields.
 
-#### `views/me.erb`
-- Added a label and checkbox for users to choose if they want to opt-out of emails.
+#### `new_schema.sql`
+- Added `event_authorizations` table creation SQL script.
 
 #### `views/admin/send_email.erb`
 - Added labels and checkboxes for admins to select if they want to send emails to all active users, all inactive users, and all users with specific tool authorizations. Also added a multiple select field for the admins to select the tool authorizations from.
