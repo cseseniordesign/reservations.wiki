@@ -29,7 +29,15 @@
 
 #### `routes/admin/events.rb`
 - Changes within the GET `/admin/events/create/?` action:
-    - grabbing all tools from the database and passing them to `admin/new_event.erb`
+    - Retrieving all tools and the selected preset from the database and passing them to the `admin/new_event.erb` file.
+- Changes within the POST `/admin/events/create/?` action:
+    - create EventAuthorization new records in the database.
+- Changes within the GET `/admin/events/:event_id/edit/?` action:
+    - Retrieving all tools and authorized_tools_ids from the database and passing them to the `admin/new_event.erb` file.
+- Changes within the POST `/admin/events/:event_id/edit/?` action:
+    - Save the updated EventAuthorization records in the database.
+- Changes within the POST `/admin/events/:event_id/delete/?` action:
+    - Remove Event Authorization records in the database that are connected to the deleted event.
 
 #### `new_schema.sql`
 - Included SQL script to create the event_authorizations table.
