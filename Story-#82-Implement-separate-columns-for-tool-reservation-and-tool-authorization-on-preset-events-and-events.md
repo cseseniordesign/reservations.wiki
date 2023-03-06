@@ -31,26 +31,20 @@
 - Changes within the GET `/admin/events/create/?` action:
     - grabbing all tools from the database and passing them to `admin/new_event.erb`
 
-#### `routes/admin/emails.rb`
-- Changes within the GET `/admin/email/send/?` action:
-    - Grab all tools from database and pass to the view.
-- Changes within the POST `/admin/email/send/?` action:
-    - Logic only considers sending emails to users where their `space_status` does not contain "no_email".
-    - Added logic for sending emails to all active users, all inactive users, and users with specific tool authorizations if the corresponding checkbox is checked. 
-    - Added logic to append a message to the email with a link to opt out of future emails if the corresponding checkbox is checked.
-
-#### `routes/admin/users.rb`
-- Added "Membership Current (opted out of emails)" to `STUDIO_STATII` so that it shows in the dropdown on the edit user page.
-
-#### `views/login.erb`
-- Added a hidden field to store the value of `next_page` so that it can be posted to the controller along with the login form fields.
-
 #### `new_schema.sql`
-- Added `event_authorizations` table creation SQL script.
+- Included SQL script to create the event_authorizations table.
 
-#### `views/admin/send_email.erb`
-- Added labels and checkboxes for admins to select if they want to send emails to all active users, all inactive users, and all users with specific tool authorizations. Also added a multiple select field for the admins to select the tool authorizations from.
-- Added a label and checkbox under the email body textarea for admins to check if they want to append a message to the email body letting the users know they can opt-out of future emails by clicking the link in the message.
+#### `views/admin/new_event.erb`
+- added authorization tool list with a checkbox. 
+- Implemented The logic for pre-selecting the authorization tools checkbox.
+- Implemented the logic to pre-select the list of authorization tools.
+
+#### `views/admin/new_preset_event.erb`
+- change the list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+
+
+
+
 
 
 
