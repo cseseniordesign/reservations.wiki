@@ -7,7 +7,7 @@
 4. From the toolbox, click the Event Presets button, then create a new preset by clicking the "+ new preset" button.  
 5. Select from the preset tool authorization list and save the new preset. 
 6. Navigate to the Events page and create a new event from the newly created preset. 
-7. Make sure that all authorization tools from the preset are preselected on the new event page, and make sure to check the checkbox next to tool authorization to save the selected list. 
+7. Ensure that all authorization tools included in the preset are already chosen by default on the new event page, and confirm that the checkbox next to tool authorization is checked to preserve the selected list.
 8. Edit the created event from Upcoming Event Items by clicking the title of the event, then modify the authorization tool list and save the updated event. 
 9. To ensure that your updates have been saved, please click on the title of the event once more. 
 10. To remove the event that you have created, navigate to the action column and select the delete button. 
