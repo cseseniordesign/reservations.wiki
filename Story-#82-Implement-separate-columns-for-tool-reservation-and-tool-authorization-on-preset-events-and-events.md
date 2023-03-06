@@ -15,7 +15,7 @@
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
-2. Follow steps 3 and up from the dev testing instructions above.
+2. Log in as an admin user, then Follow steps 3 and up from the dev testing instructions above.
 ---
 
 ### Technical Documentation 
