@@ -5,7 +5,7 @@
 2. Start your dev environment and log in with development2, so you have all permissions.
 3. Navigate to the Events tab under Admin.
 4. From the toolbox, click the Event Presets button, then create a new preset by clicking the "+ new preset" button.  
-5. Select preset tool authorization and save the new preset. 
+5. Select from the preset tool authorization list and save the new preset. 
 6. Navigate to the Events page and create a new event from the newly created preset. 
 7. Make sure that all authorization tools from the preset are preselected on the new event page, and make sure to check the checkbox next to tool authorization to save the selected list. 
 8. Edit the created event from Upcoming Event Items by clicking the title of the event, then modify the authorization tool list and save the updated event. 
