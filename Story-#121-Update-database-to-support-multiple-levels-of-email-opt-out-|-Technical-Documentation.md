@@ -5,3 +5,4 @@
        - `name` VARCHAR(255)
      - Added a new column to the `preset_emails` table to hold a foreign key to the new `email_types` table. Column added:
        - `event_type` INT(11)
+     - Also wrote a script to update current preset emails to have event types. 
