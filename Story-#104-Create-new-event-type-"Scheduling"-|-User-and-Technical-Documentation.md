@@ -21,6 +21,6 @@
 #### Database
 - Changes within the database:
      - Added a new column to the `events` table to hold whether it is a public or private event. This value will default to public (1). Column added:
-       - 'public' TINYINT(1) DEFAULT 1
-     - Inserted event type 'Scheduling' into the 'event_types' table for scheduling event creation. 
+       - `public` TINYINT(1) DEFAULT 1
+     - Inserted event type `Scheduling` into the `event_types` table for scheduling event creation. 
 
