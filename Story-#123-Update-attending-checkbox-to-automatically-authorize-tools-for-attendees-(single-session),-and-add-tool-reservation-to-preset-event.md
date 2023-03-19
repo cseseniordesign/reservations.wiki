@@ -1,24 +1,27 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Ensure you are on the most recent version of the `dev-add-event-authorizations` branch.
-2. Start your dev environment and log in with development2, so you have all permissions.
-3. Navigate to the Events tab under Admin.
+1. Ensure you are on the most recent version of the `dev-add-preset-reservations-and-complete-attendance-checkbox` branch.
+2. Start your dev environment and log in with development2 so you have all permissions.
+3. After login in with an admin account, navigate to the Events tab under Admin.
 4. From the toolbox, click the Event Presets button, then create a new preset by clicking the "+ new preset" button.  
-5. Select from the preset tool authorization list and save the new preset. 
-6. Navigate to the Events page and create a new event from the newly created preset. 
-7. Ensure that all authorization tools included in the preset are already chosen by default on the new event page, and confirm that the checkbox next to tool authorization is checked to preserve the selected list.
-8. Edit the created event from Upcoming Event Items by clicking the title of the event, then modify the authorization tool list and save the updated event. 
-9. To ensure that your updates have been saved, please click on the title of the event once more. 
-10. To remove the event that you have created, navigate to the action column and select the delete button. 
-11. Make sure that all records associated with the event have been properly removed from the `event_authorizations` table in the database.
+5. Select both from the tool authorization and reservation lists and save the new preset. 
+6. Edit the created preset by changing both tool authorization and reservation lists.
+7. Navigate to the Events page and create a new event from the newly created preset. 
+8. Ensure that all reservation/authorization tools included in the preset are chosen by default on the new event page. Confirm that the checkbox next to tool reservation/authorization is checked to preserve the selected list.
+9. Click on the event title to check the selected tools are saved.  
+10. Login from another account and sign up for the newly created event. 
+11. Login back to the admin account and navigate to the Events tab under Admin. 
+12. Access the event signups list from the signups column. 
+13. Take attendance on this page and save it. All tool permissions gained from this event will be deleted when unchecking a checked checkbox. 
+14. Ensure that the attended member gets all tool permissions of all authorization tools selected in that event without interfering with pre-existing tool permissions.  
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
-2. Log in as an admin user, then Follow steps 3-10 from the dev testing instructions above.
+2. Log in as an admin user, then Follow steps 3-14 from the dev testing instructions above.
 ---
 
-### Technical Documentation 
+### Technical Documentation (not completed yet!)
 
 #### `models/event.rb`
 - adding relationship of type "has_many" to event_authorizations. 
@@ -37,7 +40,7 @@
 - Changes within the POST `/admin/events/:event_id/edit/?` action:
     - Save the updated EventAuthorization records in the database.
 - Changes within the POST `/admin/events/:event_id/delete/?` action:
-    - Remove Event Authorization records in the database that are connected to the deleted event.
+    - Remove Event Authorization records in the database connected to the deleted event.
 
 #### `new_schema.sql`
 - Included SQL script to create the event_authorizations table.
