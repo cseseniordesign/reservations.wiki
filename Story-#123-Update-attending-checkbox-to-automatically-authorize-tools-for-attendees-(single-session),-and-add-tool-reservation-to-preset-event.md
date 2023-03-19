@@ -23,12 +23,12 @@
 
 ### Technical Documentation (not completed yet!)
 
-#### `models/event.rb`
-- adding relationship of type "has_many" to event_authorizations. 
-- adding has_authorization method. 
+#### `models/preset_event.rb`
+- adding relationship of type "has_many" to preset_events_has_resource_reservations. 
+- adding get_resource_reservations_ids, has_reservation, and has_tool_reservation methods. 
 
-#### `models/event_authorization.rb`
-- created a new class named EventAuthorization connected to events and resources tables.
+#### `models/preset_events_has_resource_reservation.rb`
+- created a new class named PresetEventsHasResourceReservation connected to preset_events and resources tables.
 
 #### `routes/admin/events.rb`
 - Changes within the GET `/admin/events/create/?` action:
@@ -43,7 +43,7 @@
     - Remove Event Authorization records in the database connected to the deleted event.
 
 #### `new_schema.sql`
-- Included SQL script to create the event_authorizations table.
+- Included SQL script to create the preset_events_has_resource_reservations table.
 
 #### `views/admin/new_event.erb`
 - added authorization tool list with a checkbox. 
@@ -52,3 +52,7 @@
 
 #### `views/admin/new_preset_event.erb`
 - change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+
+#### `views/admin/signup_list.erb`
+- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+
