@@ -31,28 +31,37 @@
 - created a new class named PresetEventsHasResourceReservation connected to preset_events and resources tables.
 
 #### `routes/admin/events.rb`
-- Changes within the GET `/admin/events/create/?` action:
-    - Retrieving all tools and the selected preset from the database and passing them to the `admin/new_event.erb` file.
-- Changes within the POST `/admin/events/create/?` action:
-    - create EventAuthorization new records in the database.
-- Changes within the GET `/admin/events/:event_id/edit/?` action:
-    - Retrieving all tools and authorized_tools_ids from the database and passing them to the `admin/new_event.erb` file.
-- Changes within the POST `/admin/events/:event_id/edit/?` action:
-    - Save the updated EventAuthorization records in the database.
-- Changes within the POST `/admin/events/:event_id/delete/?` action:
-    - Remove Event Authorization records in the database connected to the deleted event.
+1- Changes within the POST `/admin/events/:event_id/signup_list/?` action:
+    - Authorizing event attended members on event authorization tools instead of reservation tools.
+2- Changes within the POST `/admin/events/create/?` action:
+    - fixing checkbox is checked without tool selection bug. 
+3- Changes within the GET `/admin/events/presets/create/?` action:
+    - passing reservable tools to the `admin/new_preset_event.erb` file.
+
+
+4- Changes within the POST `/admin/events/presets/create/?` action:
+    - saving added reservation tools to a preset event. 
+
+5- Changes within the GET `/admin/events/presets/:preset_id/edit/?` action:
+    - passing reservable tools to the `admin/new_preset_event.erb` file.
+
+6- Changes within the POST `/admin/events/presets/:preset_id/edit/?` action:
+    - saving updated reservation tools to a preset event. 
+
+7- Changes within the POST `/admin/events/presets/:preset_id/delete/?` action:
+    - Remove reservation records in the database connected to the deleted preset event.
 
 #### `new_schema.sql`
 - Included SQL script to create the preset_events_has_resource_reservations table.
 
 #### `views/admin/new_event.erb`
-- added authorization tool list with a checkbox. 
-- Implemented The logic for pre-selecting the authorization tools checkbox.
-- Implemented the logic to pre-select the list of authorization tools.
+- added reservation tool list with a checkbox. 
+- Implemented The logic for pre-selecting the reservation tools checkbox.
+- Implemented the logic to pre-select the list of reservation tools.
 
 #### `views/admin/new_preset_event.erb`
-- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+- Adding reservation tools list.
 
 #### `views/admin/signup_list.erb`
-- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+- Adding logic to displaying the page when no one signup to the event yet. 
 
