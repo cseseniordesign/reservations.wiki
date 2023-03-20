@@ -21,7 +21,7 @@
 2. Log in as an admin user, then Follow steps 3-14 from the dev testing instructions above.
 ---
 
-### Technical Documentation (not completed yet!)
+### Technical Documentation 
 
 #### `models/preset_event.rb`
 - adding relationship of type "has_many" to preset_events_has_resource_reservations. 
