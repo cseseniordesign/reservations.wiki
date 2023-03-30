@@ -34,31 +34,20 @@
 - Creating `type_name` method, which returns the email type name. 
 
 #### `routes/admin/emails.rb`
-- Changes within the GET `/admin/events/create/?` action:
-    - Retrieving all tools and the selected preset from the database and passing them to the `admin/new_event.erb` file.
-- Changes within the POST `/admin/events/create/?` action:
-    - create EventAuthorization new records in the database.
-- Changes within the GET `/admin/events/:event_id/edit/?` action:
-    - Retrieving all tools and authorized_tools_ids from the database and passing them to the `admin/new_event.erb` file.
-- Changes within the POST `/admin/events/:event_id/edit/?` action:
-    - Save the updated EventAuthorization records in the database.
-- Changes within the POST `/admin/events/:event_id/delete/?` action:
-    - Remove Event Authorization records in the database that are connected to the deleted event.
+- Changes within the POST `/admin/email/send/?` action:
+    - Filtering email receivers based on the composed email type. 
 
 #### `routes/admin/users.rb`
-- Included SQL script to create the event_authorizations table.
+- Update the user's email preferences with opt-out checkboxes for each email type. 
 
 #### `routes/auth.rb`
-- added authorization tool list with a checkbox. 
-- Implemented The logic for pre-selecting the authorization tools checkbox.
-- Implemented the logic to pre-select the list of authorization tools.
+- Update the user's email preferences with opt-in checkboxes for each email type. 
+
 
 #### `views/admin/edit_user.erb`
-- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
-
+- Creating UI for opt-in checkboxes for each email type.
 #### `views/admin/send_email.erb`
-- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
+- Creating UI for selecting email type for the composed email.
 
 #### `views/me.erb`
-- change the tools list name from "Preset Event Tools" to "Preset Event Authorization Tools".
-
+- Creating UI for opt-out checkboxes for each email type.
