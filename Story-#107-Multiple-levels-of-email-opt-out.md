@@ -53,3 +53,6 @@
 
 #### `views/me.erb`
 - Creating UI for opt-out checkboxes for each email type.
+
+#### `new_schema.sql`
+- adding SQL scripts. 
