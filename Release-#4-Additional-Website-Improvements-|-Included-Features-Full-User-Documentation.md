@@ -147,7 +147,19 @@
 8. Ensure there are no errors in the console throughout your testing and that the page is responsive on all screen sizes.
 
 ## Story #104 Create new event type "Scheduling"
-    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23104-Create-new-event-type-%22Scheduling%22-%7C-User-and-Technical-Documentation)
+### Dev Testing Instructions
+1. Make sure you are on the most recent version of the `dev-new-event-scheduling` branch.
+2. Start your dev environment.
+3. Log in to a super user account.
+4. Navigate to the new event page and check the box to create a private event.
+5. Verify that the event appears correctly on the events table and on the calendar.
+6. Log out of the super user account.
+7. Log into a non-super user account.
+8. Verify that the event does not appear on the events table or on the calendar.
+
+### Production Testing Instructions
+1. Go to https://innovationstudio-manager.unl.edu/home/
+2. Follow steps 3 and up from the dev testing instructions above.
 
 ## Story #99 Single button for membership renewing
 ### Dev Testing Instructions
