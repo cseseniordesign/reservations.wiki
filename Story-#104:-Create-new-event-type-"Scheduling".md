@@ -1,7 +1,7 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. Make sure you are on the most recent version of the `Development` branch.
+1. Make sure you are on the most recent version of the `dev-new-event-scheduling` branch.
 2. Start your dev environment.
 3. Log in to a super user account.
 4. Navigate to the new event page and check the box to create a private event.
