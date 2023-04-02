@@ -18,7 +18,7 @@
 - Story #113 Send email when vehicle information or membership status changes
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23113-Send-email-when-vehicle-information-or-membership-status-changes-%7C-User-and-Technical-Documentation)
 - Story #104 Create new event type "Scheduling"
-    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23104-Create-new-event-type-%22Scheduling%22-%7C-User-and-Technical-Documentation)
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23104:-Create-new-event-type-%22Scheduling%22)
 - Story #99 Single button for membership renewing
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2399-Single-button-for-membership-renewing)
 - Story #98 Highlight expired members on agenda
