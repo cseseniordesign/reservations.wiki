@@ -1,0 +1,32 @@
+#### Features to be Included in Release #4
+- Story #128 Member Sign-Up Information Updates
+    - Development in progress.
+- Story #2 Member Sign-Up Captcha
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%232-Member-Sign-Up-Captcha-%7C-User-and-Technical-Documentation)
+- Story #19, #53, #123 Add attending checkbox
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23123-Update-attending-checkbox-to-automatically-authorize-tools-for-attendees-(single-session),-and-add-tool-reservation-to-preset-event)
+- Story #127 Changed forced logout time
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23127-Change-forced-logout-time-%7C-User-and-Technical-Documentation)
+- Story #130 Event Creation Input Validation Bug Fix
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23130-Event-Creation-Input-Validation)
+- Story #107 Multiple levels of email opt-out
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23107-Multiple-levels-of-email-opt-out)
+- Story #106 Update event signup to support signup using code
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23106-Update-Event-Signup-to-Support-Signup-using-a-Code-%7C-User-and-Technical-Documentation)
+- Story #106 Update event signup to support signup using code
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23106-Update-Event-Signup-to-Support-Signup-using-a-Code-%7C-User-and-Technical-Documentation)
+- Story #65 Tabs for sorting by workshop area
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2365-Tabs-for-sorting-by-workshop-area)
+- Story #113 Send email when vehicle information or membership status changes
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23113-Send-email-when-vehicle-information-or-membership-status-changes-%7C-User-and-Technical-Documentation)
+- Story #104 Create new event type "Scheduling"
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23104-Create-new-event-type-%22Scheduling%22-%7C-User-and-Technical-Documentation)
+- Story #99 Single button for membership renewing
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2399-Single-button-for-membership-renewing)
+- Story #98 Highlight expired members on agenda
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2398-Highlight-expired-members-on-agenda)
+- Story #101 Add preset emails
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23101-Add-Preset-Emails-%7C-User-and-Technical-Documentation)
+- Story #102 List event trainer on daily agenda
+    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23102-List-event-trainer-on-daily-agenda-%7C-User-and-Technical-Documentation)
+
