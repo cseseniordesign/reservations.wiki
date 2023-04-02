@@ -13,8 +13,6 @@
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23107-Multiple-levels-of-email-opt-out)
 - Story #106 Update event signup to support signup using code
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23106-Update-Event-Signup-to-Support-Signup-using-a-Code-%7C-User-and-Technical-Documentation)
-- Story #106 Update event signup to support signup using code
-    - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23106-Update-Event-Signup-to-Support-Signup-using-a-Code-%7C-User-and-Technical-Documentation)
 - Story #65 Tabs for sorting by workshop area
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%2365-Tabs-for-sorting-by-workshop-area)
 - Story #113 Send email when vehicle information or membership status changes
