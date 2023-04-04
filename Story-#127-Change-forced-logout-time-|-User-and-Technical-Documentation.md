@@ -8,12 +8,12 @@
 5. Log into the website and wait five seconds.
 6. Reload the page and confirm that it returns you to the logout screen.
 7. Test again with 10 seconds instead of 5 seconds.
-8. If both tests are successful, then undo changes and revert back to what it was `:expire_after => 12*30*24*60*60`
+8. If both tests are successful, then undo changes and revert back to what it was `:expire_after => 30*24*60*60`
 9. Ensure there are no bugs in the console or any obvious problems with the website.
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
-2. Stay logged in for a year. 
+2. Stay logged in for a month. 
 3. If it does not log you out, congratulations!
 
 ---
