@@ -1,28 +1,39 @@
 ### End User Documentation 
 
 #### Dev Testing Instructions
-1. If on a dev (local host) environment (i.e. not staging or production), make sure you are using the UNL VPN. This is necessary for emails to send properly.
-2. Click the `My Account` button in the top right corner.
-3. Make sure at least one of the `I no longer want to receive ____ emails` boxes is checked so you can test the opt-out functionality.
-4. Click `Save`.
-5. Navigate to Admin > Email.
-6. Click `Compose`.
-7. Select yourself as the only recipient. You can do this by selecting yourself under the `Specific User(s)` section.
-8. Optional: select one of the preset emails so you don’t have to type anything later.
-9. Click the `Select the Email Type:` dropdown menu and select one of the types you know you are not opted out of. Note: you can check your preferences on the `My Account` page.
-10. Ensure there is text in both the Subject and Body fields.
-11. **Double check you are the only selected recipient.**
-12. Click `Send`.
-13. You should have received the email at the address you have listed on your `My Account` page.
-14. Compose another email, this time changing the Email Type to the one you have opted out of on the `My Account` page.
-15. Ensure there is text in both the Subject and Body fields.
-16. **Double check you are the only selected recipient.**
-17. Click `Send`.
-18. Ensure you did **not** receive the email.
-19. Navigate to Admin > Users.
-20. Find yourself and click `Edit`.
-21. Under “Email Preferences,” ensure the boxes checked are the **opposite** of the boxes checked on your `My Account` page.
-22. Change some of the boxes on your Edit page and ensure the changes are reflected on your `My Account` page.
+1. If on a dev (local host) environment (i.e. not staging or production), make sure you are using the UNL VPN. This is necessary for emails to send properly. NOTE: several IP addresses have been blocked from sending emails. It is entirely likely that none of the VPN servers will be able to send email. In this case, testing must occur on the staging/production environment.
+1. Navigate to Admin > Users.
+1. Find yourself and click `Edit`.
+1. Under “Email Preferences,” make sure both the `General` and `Promotional` boxes are checked.
+1. Click `Update`.
+2. Navigate to Admin > Email.
+3. Click `Compose`.
+4. Select yourself as the only recipient. You can do this by selecting yourself under the `Specific User(s)` section.
+5. Optional: select one of the preset emails so you don’t have to type anything later.
+6. Click the `Select the Email Type:` dropdown menu and select `Promotional`.
+7. Ensure there is text in both the Subject and Body fields.
+8. **Double check you are the only selected recipient.**
+9. Click `Send`.
+10. You should have received the email at the address you have listed on your `My Account` page.
+11. Click the `My Account` button in the top right corner.
+12. Check the box `I no longer want to receive promotional emails from Nebraska Innovation Studio.` so you can test the opt-out functionality.
+13. Click `Save`.
+14. Repeat steps 2-13.
+15. Ensure you did **not** receive the email. NOTE: you may receive an alert on the page that says "No Users Selected - This email was not sent to any users." This is the desired functionality as it means all the selected users have opted out.
+16. Repeat steps 6-9.
+17. Click the `Select the Email Type:` dropdown menu and select `General`.
+18. Repeat steps 11-14.
+19. You should have received the email at the address you have listed on your `My Account` page.
+20. Navigate to Admin > Users.
+21. Find yourself and click `Edit`.
+22. Under “Email Preferences,” uncheck the `General` box.
+23. Check/uncheck the `Promotional` box.
+24. Click `Update`.
+25. Make sure the changes are reflected on your `My Account` page.
+26. Now we will make sure you do not receive `General` emails after opting out. Repeat steps 6-9.
+27. Click the `Select the Email Type:` dropdown menu and select `General`.
+28. Repeat steps 11-13.
+29. Ensure you did **not** receive the email. NOTE: you may receive an alert on the page that says "No Users Selected - This email was not sent to any users." This is the desired functionality as it means all the selected users have opted out.
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
@@ -52,7 +63,7 @@
 - Creating UI for selecting email type for the composed email.
 
 #### `views/me.erb`
-- Creating UI for opt-out checkboxes for each email type.
+- Create a checkbox to opt out of promotional emails.
 
 #### `new_schema.sql`
 - adding SQL scripts. 
