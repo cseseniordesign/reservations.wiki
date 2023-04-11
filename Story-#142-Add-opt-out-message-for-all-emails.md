@@ -2,6 +2,7 @@
 
 #### Dev Testing Instructions
 1. If on a dev (local host) environment (i.e. not staging or production), make sure you are using the UNL VPN. This is necessary for emails to send properly. NOTE: several IP addresses have been blocked from sending emails. It is entirely likely that none of the VPN servers will be able to send email. In this case, testing must occur on the staging/production environment.
+1. Ensure you are on the latest version of the `dev-all-email-opt-out` branch.
 2. Navigate to Admin > Users.
 3. Find yourself and click `Edit`.
 4. Under “Email Preferences,” make sure both the `General` and `Promotional` boxes are checked.
@@ -29,7 +30,7 @@
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/home/
-2. Log in as an admin user, then follow steps 2-25 from the dev testing instructions above.
+2. Log in as an admin user, then follow steps 3-26 from the dev testing instructions above.
 ---
 
 ### Technical Documentation 
