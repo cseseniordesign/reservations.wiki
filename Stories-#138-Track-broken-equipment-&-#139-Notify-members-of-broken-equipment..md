@@ -3,8 +3,15 @@
 #### Dev Testing Instructions (to be updated!)
 1. Ensure you are on the most recent version of the `dev-track-broken-equipment-and-notify-impacted-members` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
-3. Navigate to the Tools tab under Admin.
+3. Navigate to the `Tools` tab under Admin.
 4. Check a checkbox under the INOP column to mark a tool as an INOP tool. Then click the "Update Tools INOP Statuses" button. 
+5. Navigate to the `Events` tab under Admin.
+6. Click `New Event from Preset`
+7. Check if the tool you marked as INOP is being displayed in the reservable tools boxes. (The tool should not be displayed.)
+8. Navigate to 'Reserve Equipment` tab.
+9. Find tool that you marked as INOP and try to reserve the tool.
+10. A message should be displayed telling you the tool is currently unavailable.
+
 
 
 #### Production Testing Instructions. (to be updated!)
@@ -25,3 +32,10 @@
 #### `views/admin/tools.erb`
 - add the INOP column to the tools table with a checkbox for each tool.
 - add the "Update Tools INOP Statuses" button. 
+
+#### `views/admin/new_event.erb`
+- add check to see if tools are INOP and not display them if they are
+
+#### `views/reserve.erb`
+- display message that tool is currently out of service if INOP
+- prevent the submit button from showing so the user cannot reserve
