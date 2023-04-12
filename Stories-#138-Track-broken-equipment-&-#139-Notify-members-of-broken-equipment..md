@@ -8,7 +8,7 @@
 5. Navigate to the `Events` tab under Admin.
 6. Click `New Event from Preset`
 7. Check if the tool you marked as INOP is being displayed in the reservable tools boxes. (The tool should not be displayed.)
-8. Navigate to 'Reserve Equipment` tab.
+8. Navigate to `Reserve Equipment` tab.
 9. Find tool that you marked as INOP and try to reserve the tool.
 10. A message should be displayed telling you the tool is currently unavailable.
 
