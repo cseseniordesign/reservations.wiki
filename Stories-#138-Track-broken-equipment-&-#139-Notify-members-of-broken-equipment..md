@@ -30,12 +30,12 @@
 - Included SQL script to add INOP column to resources table.
 
 #### `views/admin/tools.erb`
-- add the INOP column to the tools table with a checkbox for each tool.
-- add the "Update Tools INOP Statuses" button. 
+- Added the INOP column to the tools table with a checkbox for each tool.
+- Added the "Update Tools INOP Statuses" button. 
 
 #### `views/admin/new_event.erb`
-- add check to see if tools are INOP and not display them if they are
+- Added check to see if tools are INOP and the ability to not display them if they are.
 
 #### `views/reserve.erb`
-- display message that tool is currently out of service if INOP
-- prevent the submit button from showing so the user cannot reserve
+- Added a message that tool is currently out of service if the tool is INOP.
+- Prevents the submit button from showing so the user cannot reserve the tool if it is INOP.
