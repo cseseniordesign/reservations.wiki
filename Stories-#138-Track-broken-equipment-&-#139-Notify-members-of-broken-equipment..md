@@ -1,1 +1,27 @@
-some text 
+### End User Documentation 
+
+#### Dev Testing Instructions (to be updated!)
+1. Ensure you are on the most recent version of the `dev-track-broken-equipment-and-notify-impacted-members` branch.
+2. Start your dev environment and log in with development2 so you have all permissions.
+3. Navigate to the Tools tab under Admin.
+4. Check a checkbox under the INOP column to mark a tool as an INOP tool. Then click the "Update Tools INOP Statuses" button. 
+
+
+#### Production Testing Instructions. (to be updated!)
+1. Go to https://innovationstudio-manager.unl.edu/home/
+2. Log in as an admin user, then Follow steps 3-10 from the dev testing instructions above.
+---
+
+### Technical Documentation 
+
+#### `routes/admin/tools.rb`
+- Changes within the POST `/admin/tools/?` action:
+    - Update tool INOP status. 
+    - /////////////////////////////////////////////////add notify member via email////////////////////
+
+#### `new_schema.sql`
+- Included SQL script to add INOP column to resources table.
+
+#### `views/admin/tools.erb`
+- add the INOP column to the tools table with a checkbox for each tool.
+- add the "Update Tools INOP Statuses" button. 
