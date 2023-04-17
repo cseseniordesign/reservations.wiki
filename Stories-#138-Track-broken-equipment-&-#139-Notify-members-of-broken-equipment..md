@@ -36,8 +36,8 @@
 
 #### `routes/admin/tools.rb`
 - Changes within the POST `/admin/tools/?` action:
-        - Update tool INOP status.
-        - Added code to automatically email users when they have a future reservation on a tool that has newly been marked as INOP.
+   - Update tool INOP status.
+   - Added code to automatically email users when they have a future reservation on a tool that has newly been marked as INOP.
 
 #### `new_schema.sql`
 - Included SQL script to add INOP column to resources table.
