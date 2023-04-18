@@ -2,14 +2,18 @@
 
 #### Dev Testing Instructions
 1. Make sure you are on the most recent version of the `dev-update-new-member-signup` branch.
-2. **Insert new member signup testing instructions here**
-3. Log in with development2 so that you have permissions to view the Admin -> Users page.
-4. Navigate to the Admin -> Users page and search for the new member you just created or any of the development accounts.
-5. Edit the user and ensure that you can now access the user's vehicle and emergency contact information from the edit user page.
+2. Navigate to `/new_members/` and sign up for a new member orientation.
+3. Fill out the form and make sure that all fields that are required must be filled out.
+4. Verify that a UNL Student/Staff/Faculty with Garage or Lot parking but without perimeter parking must check the box asking them to request parking at NIS from UNLPTS.
+5. Submit the form.
+6. Verify that there is a user created who has the same information as was put on the new member signup form. 
+7. Log in with development2 so that you have permissions to view the Admin -> Users page.
+8. Navigate to the Admin -> Users page and search for the new member you just created or any of the development accounts.
+9. Edit the user and ensure that you can now access the user's vehicle and emergency contact information from the edit user page.
     - Ensure that all create, update, and delete functions work for the vehicle and emergency contact information. Ensure that an emergency contact is only saved if a name, relationship, and primary phone are provided. To delete you would just clear out all of the fields for the emergency contact and save.
-6. Navigate to the My Account page and ensure that you can now view your account's emergency contact information.
+10. Navigate to the My Account page and ensure that you can now view your account's emergency contact information.
     - Ensure that all create, update and delete functions work for the emergency contact information. To delete you would just clear out all of the fields for the emergency contact and save. Ensure that an emergency contact is only saved if a name, relationship, and primary phone are provided.
-7. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
+11. Ensure there are no errors in the console throughout your testing and that the page is still responsive on all screen sizes.
 
 #### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Users page.
