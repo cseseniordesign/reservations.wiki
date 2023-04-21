@@ -1,7 +1,7 @@
-### End User Documentation (in progress)
+### End User Documentation
 
 
-#### Dev Testing Instructions
+#### Dev Testing Instructions (in progress)
 
 1. 
 
@@ -11,7 +11,7 @@
 
 ---
 
-### Technical Documentation
+### Technical Documentation (in progress)
 
 
 #### `file.rb`
