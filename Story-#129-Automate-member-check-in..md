@@ -18,19 +18,16 @@
 #### `routes/admin/view_check_in.rb`
 1- Changes within the GET `/admin/view_check_in/?` action:
 - Retrieving studio spaces' names from the database. 
-
 2- Changes within the GET `/admin/view_check_in/studio_spaces/?` action:
 - Retrieving studios from the database. 
-
 3- Changes within the POST `/admin/view_check_in/studio_spaces/?` action:
 - Creating a new studio space. 
-
 4- Changes within the POST `/admin/view_check_in/studio_spaces/:studio_id/delete/?` action:
 - Deleting the selected studio. 
 
 #### `routes/admin/view_check_in.rb`
 1- Changes within the GET `/check_in/?` action:
-    - Retrieving studio spaces' names from the database. 
+- Retrieving studio spaces' names from the database. 
 
 #### `views/admin/manage_studio_spaces.erb`
 - UI for managing studio spaces. 
