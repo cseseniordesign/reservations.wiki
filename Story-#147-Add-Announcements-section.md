@@ -1,24 +1,29 @@
 ### End User Documentation
 
 
-#### Dev Testing Instructions (in progress)
+#### Dev Testing Instructions
 
-1. 
+1. Ensure you are on the most recent version of the `dev-announcements` branch.
+2. Start your dev environment and log in with development2 so you have all permissions.
+3. Navigate to the Admin -> Announcements page
+4. Ensure that if there is an active announcement that the announcements textbox is prepopulated with the announcement. If not, write an announcement and save it. The announcement should now show on the home page.
+5. Go back to the Admin -> Announcements page and delete the announcement. The announcement should no longer show on the home page.
+10. Ensure there are no errors in the console throughout your testing and that the page is responsive on all screen sizes.
 
-#### Production Testing Instructions (in progress)
-
-1. 
+#### Production Testing Instructions
+1. Go to https://innovationstudio-manager.unl.edu/login/ and log in with an account that has elevated permissions to view the Admin -> Announcements page.
+2. Follow steps 3 and up from the dev testing instructions above.
 
 ---
 
-### Technical Documentation (in progress)
+### Technical Documentation
 
 
 #### `models/announcements.rb`
 - Created the `Announcements` model
 
 #### `new_schema.sql`
-- /////////////**WRITE DOCUMENTATION FOR THIS**/////////////
+- Added script for new announcements table
 
 #### `routes/admin/announcements.rb`
 - Created Admin > Announcements page.
