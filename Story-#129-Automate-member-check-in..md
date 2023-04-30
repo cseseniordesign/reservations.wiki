@@ -1,6 +1,6 @@
 ### End User Documentation 
 
-#### Dev Testing Instructions
+#### Dev Testing Instructions (Incomplete)
 1. Ensure you are on the most recent version of the `dev-add-preset-reservations-and-complete-attendance-checkbox` branch.
 2. Start your dev environment and log in with development2 so you have all permissions.
 3. After login in with an admin account, navigate to the Events tab under Admin.
@@ -16,12 +16,12 @@
 13. Take attendance on this page and save it. All tool permissions gained from this event will be deleted when unchecking a checked checkbox. 
 14. Ensure that the attended member gets all tool permissions of all authorization tools selected in that event without interfering with pre-existing tool permissions.  
 
-#### Production Testing Instructions
+#### Production Testing Instructions (Incomplete)
 1. Go to https://innovationstudio-manager.unl.edu/home/
 2. Log in as an admin user, then Follow steps 3-14 from the dev testing instructions above.
 ---
 
-### Technical Documentation 
+### Technical Documentation (Incomplete)
 
 #### `models/preset_event.rb`
 - adding relationship of type "has_many" to preset_events_has_resource_reservations. 
