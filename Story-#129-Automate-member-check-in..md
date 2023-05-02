@@ -1,6 +1,6 @@
 ### End User Documentation 
 
-#### Dev Testing Instructions (Incomplete)
+#### Dev Testing Instructions
 1. Ensure you are on the most recent version of the `dev-automate-member-check-in` branch.
 2. Start your dev environment and navigate to http://0.0.0.0:9393/check_in_login or your environments equivalent.
 3. Login with a test account that has an active membership.
@@ -24,12 +24,12 @@
 - Note that any check ins that happened under that space will still have that space listed on the log.
 
 
-#### Production Testing Instructions (Incomplete)
+#### Production Testing Instructions
 1. Go to https://innovationstudio-manager.unl.edu/check_in_login
 2. Repeat steps 3 - 16 substituting the real url for the dev url
 ---
 
-### Technical Documentation (Incomplete)
+### Technical Documentation
 
 #### `models/studio_space.rb`
 - Creating StudioSpace model and connecting with ActiveRecord. 
