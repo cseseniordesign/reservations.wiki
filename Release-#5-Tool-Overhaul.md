@@ -1,4 +1,4 @@
-#### Features to be Included in Release #4
+#### Features to be Included in Release #5
 - Story #128 Update New Member Signup
     - [User and technical documentation](https://github.com/cseseniordesign/reservations/wiki/Story-%23128-Update-New-Member-Signup-%7C-User-and-Technical-Documentation)
 - Story #138, #139 Track Broken Equipment
